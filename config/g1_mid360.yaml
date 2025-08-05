@@ -12,7 +12,7 @@
         common:
             lid_topic:  "/livox/lidar"
             imu_topic:  "/livox/imu"
-            time_sync_en: false          # ENABLE time sync for rotation
+            time_sync_en: True          # ENABLE time sync for rotation
             time_offset_lidar_to_imu: 0.0 
 
         preprocess:

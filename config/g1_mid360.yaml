@@ -12,11 +12,11 @@
         common:
             lid_topic:  "/livox/lidar"
             imu_topic:  "/livox/imu"
-            time_sync_en: True          # ENABLE time sync for rotation
+            time_sync_en: false          # ENABLE time sync for rotation
             time_offset_lidar_to_imu: 0.0 
 
         preprocess:
-            lidar_type: 4                # Livox custom messages
+            lidar_type: 1                # Livox custom messages
             scan_line: 4                 
             blind: 0.5                   
             timestamp_unit: 3            
@@ -31,7 +31,7 @@
             
             fov_degree: 360.0
             det_range: 50.0              
-            extrinsic_est_en: true      # ENABLE to auto-calibrate
+            extrinsic_est_en: False      # ENABLE to auto-calibrate
             
             # Initial guess for upside-down mounting
             # Will be refined by extrinsic estimation

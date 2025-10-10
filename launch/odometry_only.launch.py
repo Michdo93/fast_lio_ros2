@@ -31,7 +31,7 @@ def generate_launch_description():
         description='Yaml config file path'
     )
     decalre_config_file_cmd = DeclareLaunchArgument(
-        'config_file', default_value='g1_mid360.yaml',
+        'config_file', default_value='g1_mid360_odom_only.yaml',
         description='Config file'
     )
     declare_rviz_cmd = DeclareLaunchArgument(
